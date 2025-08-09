@@ -1,6 +1,8 @@
 <h1>1. Project One: React Contact Cards App</h1>
 This project was my initial dive into the React ecosystem. It's a simple, single-page application where a user can fill out a form to dynamically add contact cards to a list on the same page.
 
+<br></br>
+
 **🌟 Key Features & Concepts Learned**
 
  - Component-Based Architecture: The app is built with modular and reusable components (UserForm, UserCard, UserList).
@@ -19,6 +21,18 @@ This project was my initial dive into the React ecosystem. It's a simple, single
 Clone this repository and navigate into the project folder
 npm install
 npm run dev
+
+👤 Author
+**MD. NAYAJ MONDAL**
+
+GitHub: @mdnm18
+
+LinkedIn: in/md-nayaj-mondal
+
+Email: md.n.m.pius18@gmail.com
+
+**📄 License**
+This project is licensed under the MIT License. See the LICENSE file for details.
 
 **------------------------------------------------------------------------------------------------------------------------------------**
 
