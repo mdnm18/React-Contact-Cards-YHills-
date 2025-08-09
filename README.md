@@ -1,3 +1,27 @@
+<h1>1. Project One: React Contact Cards App</h1>
+This project was my initial dive into the React ecosystem. It's a simple, single-page application where a user can fill out a form to dynamically add contact cards to a list on the same page.
+
+**🌟 Key Features & Concepts Learned**
+
+ - Component-Based Architecture: The app is built with modular and reusable components (UserForm, UserCard, UserList).
+ - State Management: Utilized the useState hook to manage the list of contacts and form inputs.
+ - Props: Passed data from the parent App component down to child components.
+ - Dynamic Rendering: Used the .map() function to render a list of components from an array of data.
+
+**🛠️ Tech Stack**
+
+ - ReactJS (with Vite)
+ - JavaScript (ES6+)
+ - CSS3
+
+**🚀 How to Run**
+
+Clone this repository and navigate into the project folder
+npm install
+npm run dev
+
+**------------------------------------------------------------------------------------------------------------------------------------**
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
